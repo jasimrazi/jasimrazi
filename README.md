@@ -60,10 +60,3 @@ Flutter developer with **2 years of experience** building and shipping productio
 | **Tooling & CI/CD** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
 
 ---
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jasimrazi&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="Mohammed Jasim's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasimrazi&theme=dark&hide_border=true&layout=compact" alt="Top languages" height="165" />
-</p>
